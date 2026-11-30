@@ -1,0 +1,4 @@
+Food Name, Food ID, Category, Price
+Burger, F101, Fast Food, 150
+Pizza, F102, Italian, 300
+Pasta, F103, Italian, 250
